@@ -1,0 +1,15 @@
+彩虹六号Steam-Uplay转换器使用教程  
+注意：该教程仅适用于Steam版  
+Step1：选择安装文件夹  
+![](https://coldthunder11.com/R6SAdapter/Resource/Step1.jpg)  
+Step2:保存Steam版文件  
+![](https://coldthunder11.com/R6SAdapter/Resource/Step2.jpg)  
+Step3：打开Uplay，选择下载  
+![](https://coldthunder11.com/R6SAdapter/Resource/Step3.jpg)  
+Step4：将安装位置选择为Steam版的安装目录  
+![](https://coldthunder11.com/R6SAdapter/Resource/Step4.jpg)  
+Step5：等待Uplay搜索文件并完成更新，可能需要较长时间  
+Step6：保存Uplay版文件  
+![](https://coldthunder11.com/R6SAdapter/Resource/Step6.jpg)  
+Step7：完成！现在你可以自由转换Steam和uplay版本  
+以上方法原理来自网友,当R6更新后需要重新在Steam和Uplay上更新并重新保存文件，我有时间再想办法看看能不能解决
