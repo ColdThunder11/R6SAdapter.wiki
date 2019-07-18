@@ -1,6 +1,6 @@
 彩虹六号Steam-Uplay转换器使用教程  
 注意：该教程仅适用于Steam版  
-[Uplay版教程](https://github.com/ColdThunder11/R6SAdapter/wiki/UseHelp-Uplay2Steam(CN))
+[Uplay版教程](https://github.com/ColdThunder11/R6SAdapter/wiki/UseHelp-Uplay2Steam(CN))  
 Step1：选择安装文件夹  
 ![](https://coldthunder11.com/R6SAdapter/Resource/Step1.jpg)  
 Step2:保存Steam版文件  
